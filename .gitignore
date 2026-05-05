@@ -1,0 +1,8 @@
+node_modules/
+.env
+videos/
+uploads/
+frames/
+backgrounds/
+*.mp4
+*.mp3
